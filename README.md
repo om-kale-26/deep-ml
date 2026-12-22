@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**59** solved · 37 problems · 2 labs · 20 math · 0 intuition
+**60** solved · 38 problems · 2 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Add a Per-Group Average Column with GroupBy Transform](https://www.deep-ml.com/problems/1136) | easy | 2026-12-22 | [solution](problems/1136-add-a-per-group-average-column-with-groupby-transform) |
 | [Add Columns Computed from Other Columns](https://www.deep-ml.com/problems/2322) | easy | 2026-12-22 | [solution](problems/2322-add-columns-computed-from-other-columns) |
+| [Bin a Numeric Column into Labelled Groups](https://www.deep-ml.com/problems/2326) | easy | 2026-12-22 | [solution](problems/2326-bin-a-numeric-column-into-labelled-groups) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-10-24 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate R-squared for Regression Analysis](https://www.deep-ml.com/problems/69) | easy | 2026-10-30 | [solution](problems/0069-calculate-r-squared-for-regression-analysis) |
 | [Calculate Root Mean Square Error (RMSE)](https://www.deep-ml.com/problems/71) | easy | 2026-10-30 | [solution](problems/0071-calculate-root-mean-square-error-rmse) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:31:51.278Z",
+  "generated_at": "2026-12-22T15:36:19.680Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -727,6 +727,19 @@
       "last_pushed_at": "2026-12-22T15:31:49.832Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:2326": {
+      "kind": "problem",
+      "id": "2326",
+      "title": "Bin a Numeric Column into Labelled Groups",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2326",
+      "path": "problems/2326-bin-a-numeric-column-into-labelled-groups",
+      "first_solved_at": "2026-12-22T15:36:16.310Z",
+      "last_pushed_at": "2026-12-22T15:36:16.310Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
