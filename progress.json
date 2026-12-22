@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:46:59.773Z",
+  "generated_at": "2026-12-22T08:14:03.953Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -649,6 +649,19 @@
       "last_pushed_at": "2026-12-22T07:46:59.217Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:2320": {
+      "kind": "problem",
+      "id": "2320",
+      "title": "Select Rows and Columns with Boolean Masks",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2320",
+      "path": "problems/2320-select-rows-and-columns-with-boolean-masks",
+      "first_solved_at": "2026-12-22T08:14:03.808Z",
+      "last_pushed_at": "2026-12-22T08:14:03.808Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
