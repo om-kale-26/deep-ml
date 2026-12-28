@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:53:08.009Z",
+  "generated_at": "2026-12-28T09:54:30.387Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -766,6 +766,19 @@
       "last_pushed_at": "2026-12-28T09:53:08.552Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:2323": {
+      "kind": "problem",
+      "id": "2323",
+      "title": "Work with Dates: Parse, Take Parts and Measure Gaps",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2323",
+      "path": "problems/2323-work-with-dates-parse-take-parts-and-measure-gaps",
+      "first_solved_at": "2026-12-28T09:54:30.978Z",
+      "last_pushed_at": "2026-12-28T09:54:30.978Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }

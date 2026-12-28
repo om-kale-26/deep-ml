@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**62** solved · 40 problems · 2 labs · 20 math · 0 intuition
+**63** solved · 41 problems · 2 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sample Ratio Mismatch: A Chi-Square Check on Assignment Counts](https://www.deep-ml.com/problems/1455) | easy | 2026-11-15 | [solution](problems/1455-sample-ratio-mismatch-a-chi-square-check-on-assignment-counts) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-22 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-22 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
+| [Work with Dates: Parse, Take Parts and Measure Gaps](https://www.deep-ml.com/problems/2323) | easy | 2026-12-28 | [solution](problems/2323-work-with-dates-parse-take-parts-and-measure-gaps) |
 | [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-11-15 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
 | [Bayesian Linear Regression: Sequential Posterior and Predictive Bands](https://www.deep-ml.com/problems/1817) | medium | 2026-11-05 | [solution](problems/1817-bayesian-linear-regression-sequential-posterior-and-predictive-bands) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-11-06 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
