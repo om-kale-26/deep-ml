@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:58:14.626Z",
+  "generated_at": "2026-12-28T09:59:18.461Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -831,6 +831,19 @@
       "last_pushed_at": "2026-12-28T09:58:15.132Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1132": {
+      "kind": "problem",
+      "id": "1132",
+      "title": "Reshape Data with pivot_table and melt",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1132",
+      "path": "problems/1132-reshape-data-with-pivot-table-and-melt",
+      "first_solved_at": "2026-12-28T09:59:19.143Z",
+      "last_pushed_at": "2026-12-28T09:59:19.143Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }

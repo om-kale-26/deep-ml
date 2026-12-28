@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 45 problems · 2 labs · 20 math · 0 intuition
+**68** solved · 46 problems · 2 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Monthly Totals from Daily Rows](https://www.deep-ml.com/problems/2324) | medium | 2026-12-28 | [solution](problems/2324-monthly-totals-from-daily-rows) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-11-14 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-10-28 | [solution](problems/0313-numerical-gradient-checking) |
+| [Reshape Data with pivot_table and melt](https://www.deep-ml.com/problems/1132) | medium | 2026-12-28 | [solution](problems/1132-reshape-data-with-pivot-table-and-melt) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-10-29 | [solution](problems/0842-standardscaler-fit-and-transform) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-11-14 | [solution](problems/0211-two-sample-t-test-implementation) |
 
