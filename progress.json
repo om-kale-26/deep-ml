@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:54:30.387Z",
+  "generated_at": "2026-12-28T09:55:25.347Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -779,6 +779,19 @@
       "last_pushed_at": "2026-12-28T09:54:30.978Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:2324": {
+      "kind": "problem",
+      "id": "2324",
+      "title": "Monthly Totals from Daily Rows",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2324",
+      "path": "problems/2324-monthly-totals-from-daily-rows",
+      "first_solved_at": "2026-12-28T09:55:26.053Z",
+      "last_pushed_at": "2026-12-28T09:55:26.053Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
