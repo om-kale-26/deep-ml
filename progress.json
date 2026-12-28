@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:04:43.506Z",
+  "generated_at": "2026-12-28T10:08:50.311Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -857,6 +857,19 @@
       "last_pushed_at": "2026-12-28T10:04:44.021Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:1552": {
+      "kind": "problem",
+      "id": "1552",
+      "title": "Rolling Average over a Daily Series with Missing Dates",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1552",
+      "path": "problems/1552-rolling-average-over-a-daily-series-with-missing-dates",
+      "first_solved_at": "2026-12-28T10:08:51.102Z",
+      "last_pushed_at": "2026-12-28T10:08:51.102Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
