@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:55:25.347Z",
+  "generated_at": "2026-12-28T09:56:26.516Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -792,6 +792,19 @@
       "last_pushed_at": "2026-12-28T09:55:26.053Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:2327": {
+      "kind": "problem",
+      "id": "2327",
+      "title": "Compare Each Row with the Previous One",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2327",
+      "path": "problems/2327-compare-each-row-with-the-previous-one",
+      "first_solved_at": "2026-12-28T09:56:27.182Z",
+      "last_pushed_at": "2026-12-28T09:56:27.182Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
