@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**74** solved · 50 problems · 2 labs · 22 math · 0 intuition
+**75** solved · 51 problems · 2 labs · 22 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-11-14 | [solution](problems/0182-central-limit-theorem-simulation) |
 | [Clean a Messy Dataset: Dedup, Standardize, Impute](https://www.deep-ml.com/problems/1131) | medium | 2026-12-28 | [solution](problems/1131-clean-a-messy-dataset-dedup-standardize-impute) |
 | [Compare Each Row with the Previous One](https://www.deep-ml.com/problems/2327) | medium | 2026-12-28 | [solution](problems/2327-compare-each-row-with-the-previous-one) |
+| [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-29 | [solution](problems/0219-derivative-of-softmax) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-11-06 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-22 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
 | [Handle Missing Data with Imputation](https://www.deep-ml.com/problems/354) | medium | 2026-10-29 | [solution](problems/0354-handle-missing-data-with-imputation) |
