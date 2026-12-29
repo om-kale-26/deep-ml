@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:59:12.356Z",
+  "generated_at": "2026-12-29T08:01:36.419Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -892,6 +892,19 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-29T07:59:10.247Z",
       "last_pushed_at": "2026-12-29T07:59:10.247Z"
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-12-29T08:01:34.803Z",
+      "last_pushed_at": "2026-12-29T08:01:34.803Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }

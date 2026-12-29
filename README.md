@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 48 problems · 2 labs · 22 math · 0 intuition
+**73** solved · 49 problems · 2 labs · 22 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-10-29 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Sample Ratio Mismatch: A Chi-Square Check on Assignment Counts](https://www.deep-ml.com/problems/1455) | easy | 2026-11-15 | [solution](problems/1455-sample-ratio-mismatch-a-chi-square-check-on-assignment-counts) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-22 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
+| [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-12-29 | [solution](problems/0022-sigmoid-activation-function-understanding) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-22 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Work with Dates: Parse, Take Parts and Measure Gaps](https://www.deep-ml.com/problems/2323) | easy | 2026-12-28 | [solution](problems/2323-work-with-dates-parse-take-parts-and-measure-gaps) |
 | [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-11-15 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
