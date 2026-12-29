@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**71** solved · 48 problems · 2 labs · 21 math · 0 intuition
+**72** solved · 48 problems · 2 labs · 22 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -89,6 +89,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-10-24 | [solution](math/0014-orthogonality-and-projections) |
 | [Potential Outcomes and the ATE under Randomization](https://www.deep-ml.com/math-problems/102) | medium | 2026-11-15 | [solution](math/0102-potential-outcomes-and-the-ate-under-randomization) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-10-31 | [solution](math/0031-regularization-and-generalization) |
+| [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-29 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-11-14 | [solution](math/0027-statistical-inference) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-10-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-11-14 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
