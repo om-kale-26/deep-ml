@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:19:06.517Z",
+  "generated_at": "2026-12-30T10:15:16.915Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -970,6 +970,17 @@
       "last_pushed_at": "2026-12-30T09:19:04.866Z",
       "language": "python",
       "lines": 38
+    },
+    "math:127": {
+      "kind": "math",
+      "id": "127",
+      "title": "Precision and Recall at a Threshold",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/127",
+      "path": "math/0127-precision-and-recall-at-a-threshold",
+      "first_solved_at": "2026-12-30T10:15:15.338Z",
+      "last_pushed_at": "2026-12-30T10:15:15.338Z"
     }
   }
 }
