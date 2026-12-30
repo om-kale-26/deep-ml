@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:34:56.680Z",
+  "generated_at": "2026-12-30T10:42:10.201Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -992,6 +992,19 @@
       "path": "math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative",
       "first_solved_at": "2026-12-30T10:34:54.804Z",
       "last_pushed_at": "2026-12-30T10:34:54.804Z"
+    },
+    "problem:75": {
+      "kind": "problem",
+      "id": "75",
+      "title": "Generate a Confusion Matrix for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/75",
+      "path": "problems/0075-generate-a-confusion-matrix-for-binary-classification",
+      "first_solved_at": "2026-12-30T10:42:08.663Z",
+      "last_pushed_at": "2026-12-30T10:42:08.663Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
