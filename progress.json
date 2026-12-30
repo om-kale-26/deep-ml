@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:15:16.915Z",
+  "generated_at": "2026-12-30T10:34:56.680Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -981,6 +981,17 @@
       "path": "math/0127-precision-and-recall-at-a-threshold",
       "first_solved_at": "2026-12-30T10:15:15.338Z",
       "last_pushed_at": "2026-12-30T10:15:15.338Z"
+    },
+    "math:128": {
+      "kind": "math",
+      "id": "128",
+      "title": "AUC as the Probability of Ranking a Positive Above a Negative",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/128",
+      "path": "math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative",
+      "first_solved_at": "2026-12-30T10:34:54.804Z",
+      "last_pushed_at": "2026-12-30T10:34:54.804Z"
     }
   }
 }
